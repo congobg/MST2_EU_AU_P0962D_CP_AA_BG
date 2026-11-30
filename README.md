@@ -12,6 +12,21 @@ Firmware update for the **Audi MIB2 STD2Plus** head unit (`MST2_EU_AU_P0962D`, H
 | **Voice in Bulgarian mode** | Screens are Bulgarian. Navigation voice, voice control and spoken reminders (e.g. "mobile phone still in the vehicle") stay **English**, because the unit has no Bulgarian voice. |
 | **Version information** | *Settings > Version information* shows "CarPlay and Android Auto by Congo" under the software version, in every language. |
 
+## Confimrmed working MMI part numbers
+List will be updated when there is user feedback :)
+| HW Part no | HW Rev |
+|---|---|
+| 8W0035824A | 710 |
+| 8W0035824C | 721 |
+| 81A035824D | 722 |
+* 8W0035824A is where it all started.
+
+## WiFi
+The module is equipped with a Bluetooth/Wi-Fi unit with part number **UGZZF-2 02A**, which does not include Wi-Fi functionality.
+Replacing it with a **UGZZF-1 02A**, or another compatible UGZZF-1 unit from VW Delphi or Technisat, will enable Wi-Fi functionality.
+At this stage, I do not plan to implement the Wi-Fi smartphone integration option due to time constraints.
+![BTMOD](pictures/BTMOD.jpg)
+
 ## What was done
 
 **CarPlay and Android Auto**
