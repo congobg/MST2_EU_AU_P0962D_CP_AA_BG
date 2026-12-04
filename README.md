@@ -27,6 +27,11 @@ Firmware update for the **Audi MIB2 STD2Plus** head unit (`MST2_EU_AU_P0962D`, H
 - CarPlay, Android Auto, Bulgarian menus and flag, English voice and reminders, and the Version information line all work.
 - The system ran stable with automatic crash recovery switched back on (`platformrestart_no` removed).
 
+## USB compatibility check
+Audi smartphone interface requires that the car have full USB interface already installed.
+If you have the Charge only one then Smartphone interface will not work. You need to change the AMI interface and install the required wiring.
+![USB](pictures/USB.png)
+
 ## How to install
 
 1. Download the software pack from [here](https://mega.nz/folder/1pg0mLbR#62Iy2sjDPBvMu1MiRGjokg)
