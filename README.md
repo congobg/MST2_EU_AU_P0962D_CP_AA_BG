@@ -64,10 +64,24 @@ If you have the Charge only one then Smartphone interface will not work. You nee
 - *Settings > Language > Български* switches the menus to Bulgarian.
 - Connecting an iPhone (CarPlay) or an Android phone (Android Auto) by USB starts the smartphone interface.
 
+## Coding
+
+- 5F > Adaptation > Vehicle configuration > Apple_DIO and Google_GAL > Yes/Enabled/Installed
+- 5F > Codinf > USB > iPOD.
+
+## FEC Activation
+Use this activator > https://mega.nz/file/0hBg0JxQ#YVcB5w8oF7GAkH4MK5mKaP9kmx64FvufC_c8DRbkn1U
+
 ## Good to know
 
 - **Back to stock.** Flash the original `MST2_EU_AU_P0962D` package the same way (Manual SWDL > Select all).
 - **Other languages are unaffected.** They keep their own texts, voice and keyboard.
+
+## Support
+
+<a href="https://buymeacoffee.com/congobgk">
+  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="217">
+</a>
 
 ![Smartphone icon](pictures/ScreenShot_20140901_000141_MAIN_WIZAR_prOff.png)
 
